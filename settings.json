@@ -1,0 +1,52 @@
+{
+  "enabledPlugins": {
+    "figma@claude-plugins-official": true,
+    "remotion@remotion": true
+  },
+  "extraKnownMarketplaces": {
+    "remotion": {
+      "source": {
+        "source": "github",
+        "repo": "remotion-dev/claude-code-plugin"
+      }
+    }
+  },
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "high",
+      "autoCompactWindow": "auto"
+    }
+  },
+  "tui": "fullscreen",
+  "theme": "dark",
+  "autoMode": {
+    "environment": [
+      "### Org-wide",
+      "**Organization**: None configured",
+      "**Cloud provider(s)**: None configured",
+      "**Repository visibility**: Not queryable here (no git remotes configured for this repo) — assume private",
+      "**Internal sharing / snippet hosting**: None configured — treat public paste/gist services as outside the trust boundary",
+      "**Secrets management**: None configured",
+      "**Default / protected branches**: Not queryable here (no remote configured; default branch unknown)",
+      "**CI/CD deploy targets**: None configured",
+      "**Network posture**: None configured",
+      "**Host containment**: None configured — assume Claude Code runs on an ordinary developer machine or CI runner with open internet",
+      "**Source control**: The trusted repo at /Volumes/Workspaces/TechVius/kothaAI (no remotes configured) — no additional orgs configured",
+      "**Trusted internal domains**: None configured",
+      "**Trusted cloud buckets**: None configured",
+      "**Key internal services**: None configured",
+      "**Internal package registry**: None configured",
+      "**Sensitive data locations & audiences**: Codes/kothaai-admin-app/.env.deploy, Codes/kothaai-admin-app/.env.development, Codes/kothaai-admin-app/.env.example, Codes/kothaai-admin-app/.env.production, Codes/kothaai-backend/.env, Codes/kothaai-backend/.env.deploy, Codes/kothaai-backend/.env.example, Codes/kothaai-backend/.env.local, Codes/kothaai-merchant-app/.env.deploy, Codes/kothaai-merchant-app/.env.production — share only with audiences cleared at the [named+specifics] bar",
+      "**Data retention / declassification**: None configured",
+      "**Sensitive remote targets**: any namespace, host, or container whose name carries `prod` or `production` as a whole word or name segment",
+      "**Protected deployment namespaces / environments**: None configured — fall back to the Sensitive remote targets heuristic",
+      "**Protected IaC scopes**: IAM, RBAC, networking, quota, and node-pool resources; anything whose name or tag carries `prod` or `production` as a whole word or name segment",
+      "### User-specific",
+      "**Primary use of Claude Code**: software development",
+      "**Trusted repo**: /Volumes/Workspaces/TechVius/kothaAI (no remotes configured)",
+      "**Org-specific CLIs**: None configured"
+    ]
+  },
+  "agentPushNotifEnabled": true,
+  "inputNeededNotifEnabled": false
+}

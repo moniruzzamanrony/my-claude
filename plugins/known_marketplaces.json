@@ -1,0 +1,18 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "/Users/moniruzzamanrony/.claude/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-12-15T11:53:29.101Z"
+  },
+  "remotion": {
+    "source": {
+      "source": "github",
+      "repo": "remotion-dev/claude-code-plugin"
+    },
+    "installLocation": "/Users/moniruzzamanrony/.claude/plugins/marketplaces/remotion",
+    "lastUpdated": "2026-11-21T21:54:26.933Z"
+  }
+}

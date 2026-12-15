@@ -1,0 +1,22 @@
+# Allowlist: ignore everything, then re-include what should be tracked.
+/*
+
+!/.gitignore
+!/settings.json
+!/skills/
+!/plans/
+!/project-context/
+
+# Plugins: track only the install manifests, not caches or downloaded code
+!/plugins/
+/plugins/*
+!/plugins/installed_plugins.json
+!/plugins/known_marketplaces.json
+
+# Never track these anywhere
+.DS_Store
+settings.local.json
+
+# Deleted and claude.ai-synced skills are managed by Claude, not by you
+/skills/.trash/
+/skills/synced/

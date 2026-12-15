@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "plugins": {
+    "figma@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/moniruzzamanrony/.claude/plugins/cache/claude-plugins-official/figma/2.2.211",
+        "version": "2.2.211",
+        "installedAt": "2026-09-17T01:08:30.101Z",
+        "lastUpdated": "2026-11-18T23:24:16.820Z",
+        "gitCommitSha": "43a06ff1738935ad5c3d9b0437b5373aaf45cdc3"
+      }
+    ],
+    "remotion@remotion": [
+      {
+        "scope": "user",
+        "installPath": "/Users/moniruzzamanrony/.claude/plugins/cache/remotion/remotion/4.0.545",
+        "version": "4.0.545",
+        "installedAt": "2026-11-21T21:54:30.871Z",
+        "lastUpdated": "2026-11-21T21:54:30.871Z",
+        "gitCommitSha": "41d650629fc596df6021328d809ceddad5afa7f4",
+        "entryDeclarations": {
+          "strict": true,
+          "sourceIsExternal": true
+        }
+      }
+    ]
+  }
+}
