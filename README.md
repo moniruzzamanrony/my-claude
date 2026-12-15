@@ -1,4 +1,4 @@
-# my-claude
+# My claude setup
 
 My [Claude Code](https://claude.com/claude-code) setup: custom **skills**, **settings**, **plugins**, **saved plans** and the **project knowledge base** the skills read and write.
 
